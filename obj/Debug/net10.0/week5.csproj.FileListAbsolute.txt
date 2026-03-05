@@ -1,0 +1,14 @@
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.AssemblyInfoInputs.cache
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.AssemblyInfo.cs
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.csproj.CoreCompileInputs.cache
+C:\Users\redko\RiderProjects\week5\week5\bin\Debug\net10.0\week5.exe
+C:\Users\redko\RiderProjects\week5\week5\bin\Debug\net10.0\week5.deps.json
+C:\Users\redko\RiderProjects\week5\week5\bin\Debug\net10.0\week5.runtimeconfig.json
+C:\Users\redko\RiderProjects\week5\week5\bin\Debug\net10.0\week5.dll
+C:\Users\redko\RiderProjects\week5\week5\bin\Debug\net10.0\week5.pdb
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.dll
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\refint\week5.dll
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.pdb
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\week5.genruntimeconfig.cache
+C:\Users\redko\RiderProjects\week5\week5\obj\Debug\net10.0\ref\week5.dll
